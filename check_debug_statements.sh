@@ -29,7 +29,7 @@ DIR="."
 # Check if another argument was provided.
 # if so, set the path to the provided directory.
 if [ ! -z "$2" ]; then
-	dir="$2" # given directory
+	DIR="$2" # Given directory
 fi
 
 # Now search through with `grep -R` in the given directory. Store the result in a variable.
